@@ -2,7 +2,7 @@
 
 A decision-support tool that estimates how risky a loan applicant is, built on the Kaggle [Home Credit Default Risk](https://www.kaggle.com/c/home-credit-default-risk) dataset.
 
-**Live app:** [paste your streamlit.app link here]
+**Live app:** https://homecreditriskapp-tx6tkde3vwmfnn48jvixyx.streamlit.app/
 
 > Class project. Trained on public Kaggle data. It is **not** a real lending tool and must not be used to make credit decisions.
 
@@ -65,5 +65,6 @@ python -m streamlit run scorer_app.py
 Raw data is from Kaggle's Home Credit Default Risk competition and is not included in this repository. Download it from Kaggle under its terms.
 
 ## Team
-
-[Names]
+Anchal aggarwal
+Akanksha Kamde 
+Jatin Manral
