@@ -65,6 +65,6 @@ python -m streamlit run scorer_app.py
 Raw data is from Kaggle's Home Credit Default Risk competition and is not included in this repository. Download it from Kaggle under its terms.
 
 ## Team
-Anchal aggarwal
-Akanksha Kamde 
+Anchal aggarwal,
+Akanksha Kamde,
 Jatin Manral
